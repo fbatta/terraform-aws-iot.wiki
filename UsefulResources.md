@@ -1,5 +1,3 @@
-# Useful resources
-
 <!-- TODO: move these resources to the proper repo once created -->
 ## ESP32 features
 
